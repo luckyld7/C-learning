@@ -1,8 +1,0 @@
-#include <stdio.h>
-
-int main() {
-  printf("Hello world! ") ;
-  printf("I am learning c.");
-  printf(" and it is awesome") ;
-return 0;
-}
